@@ -1,0 +1,61 @@
+text,label,urgency_score
+"Enemy forces spotted at northern checkpoint",danger,9
+"Bomb detected near the bridge evacuate now",danger,10
+"Sniper fire reported in sector 4",danger,9
+"Civilian casualties reported in the market",danger,8
+"IED found on main supply route",danger,10
+"Hostile vehicle approaching the gate",danger,8
+"Gunshots heard near the command post",danger,9
+"Attack on the convoy reported",danger,9
+"Chemical smell detected near warehouse",danger,10
+"Militant group advancing from the east",danger,9
+"Suspicious package found at entrance",warning,7
+"Unknown individuals moving near perimeter",warning,6
+"Unidentified vehicle parked outside base",warning,6
+"Unusual movement spotted near border",warning,5
+"Communication lines have been cut",warning,7
+"Power outage in sector 2",warning,5
+"Missing soldier last seen near river",warning,7
+"Protest turning violent near city center",warning,6
+"Shots fired in the distance",warning,6
+"Road blocked by unknown group",warning,6
+"Patrol returning to base",safe,1
+"Routine inspection completed",safe,1
+"All clear in sector 3",safe,0
+"Supply convoy arrived safely",safe,0
+"Training exercise ongoing today",safe,0
+"Checkpoint operational normal traffic",safe,1
+"Weather conditions clear visibility good",safe,0
+"Commander confirmed safe arrival",safe,0
+"Medical team standing by",safe,1
+"Communication check all units responding",safe,0
+"Urgent backup needed at eastern gate now",danger,10
+"We are surrounded request immediate support",danger,10
+"Soldiers down need medical evacuation",danger,10
+"Fire spreading to ammunition depot",danger,10
+"Multiple explosions heard near HQ",danger,9
+"Enemy has breached the perimeter",danger,10
+"Sniper taking out our units one by one",danger,10
+"Hostages taken at the embassy",danger,9
+"Nuclear material reported missing",danger,10
+"Biological agent suspected in water supply",danger,10
+"Civilian evacuation in progress",warning,6
+"Increased patrol activity near border",warning,5
+"Intelligence report of planned attack",warning,8
+"Suspicious drone spotted overhead",warning,7
+"Unknown radio frequency detected",warning,5
+"Curfew imposed in downtown area",warning,4
+"Foreign military vehicles spotted",warning,6
+"Encrypted message intercepted",warning,6
+"Crowd gathering near government building",warning,5
+"Bridge under surveillance",warning,4
+"Morning briefing completed",safe,0
+"Units in position awaiting orders",safe,1
+"No activity reported overnight",safe,0
+"Supply lines confirmed secure",safe,0
+"Medical supplies delivered",safe,0
+"Base perimeter secure",safe,0
+"All personnel accounted for",safe,0
+"Vehicle maintenance completed",safe,1
+"Communications tower operational",safe,0
+"Relief team arrived at camp",safe,0

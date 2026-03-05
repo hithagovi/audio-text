@@ -1,0 +1,45 @@
+{
+  "critical": {
+    "score": 10,
+    "words": [
+      "bomb", "explosive", "detonate", "suicide bomber", "IED",
+      "chemical weapon", "biological weapon", "nuclear", "dirty bomb",
+      "massacre", "genocide", "hostage", "kidnap", "assassinate",
+      "shoot", "gunfire", "sniper", "ambush", "grenade", "missile",
+      "rocket", "airstrike", "execution", "beheading", "terrorist"
+    ]
+  },
+  "high": {
+    "score": 8,
+    "words": [
+      "attack", "threat", "weapon", "armed", "militant", "insurgent",
+      "explosive device", "raid", "siege", "casualty", "wounded",
+      "kill", "dead", "danger", "emergency", "evacuate", "breach",
+      "infiltrate", "sabotage", "mortar", "artillery", "convoy"
+    ]
+  },
+  "medium": {
+    "score": 5,
+    "words": [
+      "suspicious", "alert", "warning", "conflict", "riot", "protest",
+      "unrest", "gunshot", "fire", "explosion", "injury", "missing",
+      "pursuit", "standoff", "lockdown", "curfew", "blockade",
+      "surveillance", "intercept", "recon", "patrol"
+    ]
+  },
+  "low": {
+    "score": 2,
+    "words": [
+      "unusual", "movement", "gathering", "unknown", "unidentified",
+      "report", "incident", "disturbance", "noise", "vehicle",
+      "border", "checkpoint", "perimeter", "sector", "zone"
+    ]
+  },
+  "safe_context": {
+    "score": -3,
+    "words": [
+      "drill", "exercise", "training", "simulation", "test",
+      "movie", "game", "fiction", "historical", "news report"
+    ]
+  }
+}
